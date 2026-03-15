@@ -35,5 +35,5 @@ Depends: ${misc:Depends},
          setserial,
          squashfs-tools,
          util-linux
-Description: TrueNAS Installer
+Description: Tyrone Verta Pro Installer
  TrueNAS Installer

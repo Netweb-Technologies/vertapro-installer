@@ -1,5 +1,5 @@
 [Unit]
-Description=TrueNAS Installer
+Description=Tyrone Verta Pro Installer
 
 [Service]
 ExecStart=/usr/bin/python3 -m truenas_installer --server

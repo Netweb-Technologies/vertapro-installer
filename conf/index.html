@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TrueNAS Installer</title>
+    <title>Verta Pro Installer</title>
     <style>
         /* Base Reset */
         * {
@@ -321,13 +321,13 @@
                 const maxDuration = 5 * 60 * 1000; // 5 minutes
                 const pollInterval = 5000; // 5 seconds
                 const startTime = Date.now();
-                uiState.setStatus('Initializing TrueNAS Connect. This may take a moment.');
+                uiState.setStatus('Initializing Verta Pro Connect. This may take a moment.');
 
                 this.tncConfigInterval = setInterval(async () => {
                     try {
                         const tncConfig = await this.call('tnc_config');
                         if (tncConfig.initialization_completed) {
-                            uiState.setStatus('TrueNAS Connect successfully initialized', 'success');
+                            uiState.setStatus('Verta Pro Connect successfully initialized', 'success');
                             setTimeout(() => {
                                 window.close();
                             }, 3000);
@@ -337,7 +337,7 @@
 
                         // Check if 5 minutes have elapsed
                         if (Date.now() - startTime >= maxDuration) {
-                            uiState.setStatus('TrueNAS Connect setup timeout', 'error');
+                            uiState.setStatus('Verta Pro Connect setup timeout', 'error');
                             this.stopTNCConfigPolling();
                         }
                     } catch (error) {
